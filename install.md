@@ -71,7 +71,7 @@ dns match options:
 $ sudo iptables -A DNSCHECK -m dns -j ACCEPT
 $ sudo iptables --list -n -v
      0     0 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0           dns
-``
+```
 
 ## xt_dns.so (kernel module)
 ```
@@ -96,6 +96,9 @@ dns
 ```
 
 ## matching test
-dig @serverip localhost
+```
+dig @${serverip} hogehoge.com.
+
 $ sudo iptables --list -n -v
     1    66 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0           dns
+```
