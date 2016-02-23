@@ -4,7 +4,7 @@
 sudo yum install gcc make automake libtool \
 iptables-devel kernel-headers-`uname -r` kernel-devel-`uname -r`
 
-git clone -b kernel2.6 https://github.com/mimuret/iptables-ext-dns.git
+git clone https://github.com/mimuret/iptables-ext-dns.git
 cd iptables-ext-dns
 
 ./autogen.sh
