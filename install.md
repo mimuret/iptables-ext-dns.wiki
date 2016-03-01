@@ -35,9 +35,9 @@ sudo make install
 ```
 
 # test
+```
 git clone https://github.com/mimuret/iptables-ext-dns.git
 cd iptables-ext-dns
 sudo ./install-dependencies.sh --debug
 sudo make check
-
 ```
